@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261128093226 +0800">
+<tv date="20261128175226 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -22734,34 +22734,40 @@
 	<programme channel="宁夏卫视" start="20261127234000 +0800" stop="20261127235900 +0800">
 		<title lang="zh">戏曲篇新凤霞</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128000000 +0800" stop="20261128004000 +0800">
+	<programme channel="宁夏卫视" start="20261128000000 +0800" stop="20261128000800 +0800">
 		<title lang="zh">精彩呈现</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128004000 +0800" stop="20261128012500 +0800">
+	<programme channel="宁夏卫视" start="20261128000800 +0800" stop="20261128003800 +0800">
+		<title lang="zh">百年巨匠(2)</title>
+	</programme>
+	<programme channel="宁夏卫视" start="20261128003800 +0800" stop="20261128012400 +0800">
 		<title lang="zh">破晓东方(22)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128012500 +0800" stop="20261128021000 +0800">
+	<programme channel="宁夏卫视" start="20261128012400 +0800" stop="20261128020900 +0800">
 		<title lang="zh">破晓东方(23)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128021000 +0800" stop="20261128033300 +0800">
+	<programme channel="宁夏卫视" start="20261128020900 +0800" stop="20261128030500 +0800">
 		<title lang="zh">记住乡愁(10)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128033300 +0800" stop="20261128040400 +0800">
+	<programme channel="宁夏卫视" start="20261128030500 +0800" stop="20261128033200 +0800">
+		<title lang="zh">记住乡愁(10)</title>
+	</programme>
+	<programme channel="宁夏卫视" start="20261128033200 +0800" stop="20261128040200 +0800">
 		<title lang="zh">家园(2)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128040400 +0800" stop="20261128042000 +0800">
+	<programme channel="宁夏卫视" start="20261128040200 +0800" stop="20261128041700 +0800">
 		<title lang="zh">家园(3)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128042000 +0800" stop="20261128043500 +0800">
+	<programme channel="宁夏卫视" start="20261128041700 +0800" stop="20261128043500 +0800">
 		<title lang="zh">我的幸福密码</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128043500 +0800" stop="20261128052300 +0800">
+	<programme channel="宁夏卫视" start="20261128043500 +0800" stop="20261128052200 +0800">
 		<title lang="zh">大漠枪神(18)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128052300 +0800" stop="20261128061100 +0800">
+	<programme channel="宁夏卫视" start="20261128052200 +0800" stop="20261128060700 +0800">
 		<title lang="zh">大漠枪神(19)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261128061100 +0800" stop="20261128070100 +0800">
+	<programme channel="宁夏卫视" start="20261128060700 +0800" stop="20261128070100 +0800">
 		<title lang="zh">大漠枪神(20)</title>
 	</programme>
 	<programme channel="宁夏卫视" start="20261128070100 +0800" stop="20261128073000 +0800">
@@ -42822,10 +42828,10 @@
 	<programme channel="陕西卫视" start="20261128074200 +0800" stop="20261128083500 +0800">
 		<title lang="zh">包青天之开封奇案</title>
 	</programme>
-	<programme channel="陕西卫视" start="20261128083500 +0800" stop="20261128091800 +0800">
+	<programme channel="陕西卫视" start="20261128083500 +0800" stop="20261128092100 +0800">
 		<title lang="zh">包青天之开封奇案</title>
 	</programme>
-	<programme channel="陕西卫视" start="20261128091800 +0800" stop="20261128095900 +0800">
+	<programme channel="陕西卫视" start="20261128092100 +0800" stop="20261128095900 +0800">
 		<title lang="zh">包青天之开封奇案</title>
 	</programme>
 	<programme channel="陕西卫视" start="20261128095900 +0800" stop="20261128110400 +0800">
