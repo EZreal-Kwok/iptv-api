@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-26 15:54:38,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-26 23:58:15,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -18,14 +18,11 @@ CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
 CCTV-9,http://cdn5.163189.xyz/163189/cctv9$订阅源
 CCTV-11,http://go.kdsvip.top/ysp/cctv11$订阅源
-CCTV-11,http://www.ikerobot.com:1234/667987558$订阅源
-CCTV-11,http://www.ikerobot.com:1234/667987558$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
 CCTV-14,http://go.kdsvip.top/ysp/cctv14$订阅源
 CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16-2$订阅源
 CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
 CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
