@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-01 16:59:35,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2027-01-02 01:48:44,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -24,7 +24,6 @@ CCTV-14,http://go.kdsvip.top/ysp/cctv14$订阅源
 CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16$订阅源
 CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16$订阅源
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16-2$订阅源
 CCTV-16,https://cdn.qd.je/163189.php?id=cctv16$订阅源
 CCTV-16,https://cdn.qd.je/163189.php?id=cctv16$订阅源
 CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
